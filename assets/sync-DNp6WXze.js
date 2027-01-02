@@ -1,0 +1,1 @@
+import{Gs as e,Nn as t,gs as n}from"./index-B4c4neG0.js";function r(){try{return(n(`cll2:settings`)||{}).aiOff===!0}catch{return!1}}function i(){if(r()||!e())return!1;let i=n(t);return!!(i&&i.ai)}export{i as n,r as t};
